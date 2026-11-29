@@ -68,6 +68,7 @@ article img,.lead-story img,.card img{border-radius:var(--r)}
 
 .cta{display:block;text-align:center;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:700;font-size:16.5px;padding:16px 22px;margin:8px 0 10px;border-radius:999px;box-shadow:0 8px 20px rgba(37,99,235,.28)}
 .cta:hover{background:var(--accent-2)}
+.cta s,.stickybar span s{opacity:.72;font-weight:400;margin-right:2px}
 .cta-sub{text-align:center;font-size:13px;color:var(--muted);margin-bottom:6px}
 
 /* ---------- ranked entries (best-of) ---------- */
